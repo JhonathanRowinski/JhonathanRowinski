@@ -1,5 +1,9 @@
 <div align="left">
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=JhonathanRowinski&label=VISITORS&color=334155&style=for-the-badge" alt="Visitors" />
+</p>
+
 # Jhonathan Rowinski
 
 ### Desenvolvedor Full Stack
@@ -55,13 +59,17 @@ Angular · React · React Native · Next.js · TypeScript · JavaScript · RxJS 
 
 ### Back-End
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-C# · .NET · .NET Core · .NET Framework · ASP.NET Core · ASP.NET Web API · ASP.NET MVC · Node.js · NestJS · Entity Framework Core · APIs REST · JWT
+.NET · .NET Core · .NET Framework · ASP.NET Core · ASP.NET Web API · ASP.NET MVC · Entity Framework Core · C# · Node.js · NestJS · TypeScript · Prisma ORM · OAuth 2.0 · JWT · APIs REST
 
 ### Bancos de dados
 
@@ -70,6 +78,21 @@ C# · .NET · .NET Core · .NET Framework · ASP.NET Core · ASP.NET Web API · 
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
 
 SQL Server · MySQL · RavenDB · DynamoDB
+
+### Arquitetura e práticas
+
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-334155?style=flat-square)
+![DDD](https://img.shields.io/badge/DDD-334155?style=flat-square)
+
+Micro Frontends · Clean Architecture · Domain-Driven Design (DDD) · Design Patterns · Clean Code · CI/CD
+
+### Testes e qualidade
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Karma](https://img.shields.io/badge/Karma-56C5A8?style=flat-square&logo=karma&logoColor=white)
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
+
+Jest · Karma · Jasmine · xUnit · NUnit · Testes automatizados · Testes de integração · Testes unitários · Code Review
 
 ### Cloud & DevOps
 
@@ -80,29 +103,22 @@ SQL Server · MySQL · RavenDB · DynamoDB
 
 AWS · S3 · SQS · SNS · Lambda · EventBridge · API Gateway · Docker · Git · GitHub Actions · Bitbucket Pipelines
 
-### Testes e qualidade
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Karma](https://img.shields.io/badge/Karma-56C5A8?style=flat-square&logo=karma&logoColor=white)
-![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
-
-Jest · Karma · Jasmine · xUnit · NUnit · Testes unitários · Code Review
-
-### Arquitetura e práticas
-
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-334155?style=flat-square)
-![DDD](https://img.shields.io/badge/DDD-334155?style=flat-square)
-![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)
-
-Micro Frontends · Clean Architecture · Domain-Driven Design (DDD) · Design Patterns · Clean Code · Scrum · CI/CD
-
-### Desenvolvimento assistido por IA
+### Desenvolvimento com IA
 
 ![OpenAI](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
 
 OpenAI Codex · GitHub Copilot · Claude Code · Specification-Driven Development (SDD) · Context Engineering
+
+### Metodologias ágeis e gestão de projetos
+
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=flat-square&logo=scrumalliance&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
+
+Scrum · Sprint Planning · Backlog Refinement · Daily Scrum · Sprint Review · Sprint Retrospective · ClickUp · Jira · Trello
 
 ---
 
